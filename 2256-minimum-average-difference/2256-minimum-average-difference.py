@@ -4,7 +4,6 @@ class Solution:
         pfx = [0]
         for x in nums:
             pfx.append(pfx[-1]+x)
-        fi, si = 1, n-1
         res = inf
         ans = 0
         flag = False
