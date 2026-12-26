@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/0xp-g/dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/0xp-g/dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0463-island-perimeter](https://github.com/0xp-g/dsa/tree/master/0463-island-perimeter) |
+| [0474-ones-and-zeroes](https://github.com/0xp-g/dsa/tree/master/0474-ones-and-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/0xp-g/dsa/tree/master/0485-max-consecutive-ones) |
 | [0518-coin-change-ii](https://github.com/0xp-g/dsa/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/0xp-g/dsa/tree/master/0542-01-matrix) |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/0xp-g/dsa/tree/master/0383-ransom-note) |
 | [0399-evaluate-division](https://github.com/0xp-g/dsa/tree/master/0399-evaluate-division) |
 | [0424-longest-repeating-character-replacement](https://github.com/0xp-g/dsa/tree/master/0424-longest-repeating-character-replacement) |
+| [0474-ones-and-zeroes](https://github.com/0xp-g/dsa/tree/master/0474-ones-and-zeroes) |
 | [0516-longest-palindromic-subsequence](https://github.com/0xp-g/dsa/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/0xp-g/dsa/tree/master/0583-delete-operation-for-two-strings) |
 | [0647-palindromic-substrings](https://github.com/0xp-g/dsa/tree/master/0647-palindromic-substrings) |
@@ -415,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/0xp-g/dsa/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/0xp-g/dsa/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/0xp-g/dsa/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/0xp-g/dsa/tree/master/0474-ones-and-zeroes) |
 | [0516-longest-palindromic-subsequence](https://github.com/0xp-g/dsa/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/0xp-g/dsa/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/0xp-g/dsa/tree/master/0542-01-matrix) |
@@ -867,9 +870,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0474-ones-and-zeroes](https://github.com/0xp-g/dsa/tree/master/0474-ones-and-zeroes) |
 | [1049-last-stone-weight-ii](https://github.com/0xp-g/dsa/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
+| [0474-ones-and-zeroes](https://github.com/0xp-g/dsa/tree/master/0474-ones-and-zeroes) |
 | [1049-last-stone-weight-ii](https://github.com/0xp-g/dsa/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
