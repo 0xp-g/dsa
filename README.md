@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0792-number-of-matching-subsequences](https://github.com/0xp-g/dsa/tree/master/0792-number-of-matching-subsequences) |
 | [0815-bus-routes](https://github.com/0xp-g/dsa/tree/master/0815-bus-routes) |
 | [0875-koko-eating-bananas](https://github.com/0xp-g/dsa/tree/master/0875-koko-eating-bananas) |
+| [0879-profitable-schemes](https://github.com/0xp-g/dsa/tree/master/0879-profitable-schemes) |
 | [0904-fruit-into-baskets](https://github.com/0xp-g/dsa/tree/master/0904-fruit-into-baskets) |
 | [0907-koko-eating-bananas](https://github.com/0xp-g/dsa/tree/master/0907-koko-eating-bananas) |
 | [0907-sum-of-subarray-minimums](https://github.com/0xp-g/dsa/tree/master/0907-sum-of-subarray-minimums) |
@@ -426,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/0xp-g/dsa/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/0xp-g/dsa/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0792-number-of-matching-subsequences](https://github.com/0xp-g/dsa/tree/master/0792-number-of-matching-subsequences) |
+| [0879-profitable-schemes](https://github.com/0xp-g/dsa/tree/master/0879-profitable-schemes) |
 | [0907-sum-of-subarray-minimums](https://github.com/0xp-g/dsa/tree/master/0907-sum-of-subarray-minimums) |
 | [0931-minimum-falling-path-sum](https://github.com/0xp-g/dsa/tree/master/0931-minimum-falling-path-sum) |
 | [1049-last-stone-weight-ii](https://github.com/0xp-g/dsa/tree/master/1049-last-stone-weight-ii) |
@@ -871,10 +873,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0474-ones-and-zeroes](https://github.com/0xp-g/dsa/tree/master/0474-ones-and-zeroes) |
+| [0879-profitable-schemes](https://github.com/0xp-g/dsa/tree/master/0879-profitable-schemes) |
 | [1049-last-stone-weight-ii](https://github.com/0xp-g/dsa/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0474-ones-and-zeroes](https://github.com/0xp-g/dsa/tree/master/0474-ones-and-zeroes) |
+| [0879-profitable-schemes](https://github.com/0xp-g/dsa/tree/master/0879-profitable-schemes) |
 | [1049-last-stone-weight-ii](https://github.com/0xp-g/dsa/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
