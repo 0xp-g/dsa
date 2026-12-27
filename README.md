@@ -221,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2697-lexicographically-smallest-palindrome](https://github.com/0xp-g/dsa/tree/master/2697-lexicographically-smallest-palindrome) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/0xp-g/dsa/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3797-design-spreadsheet](https://github.com/0xp-g/dsa/tree/master/3797-design-spreadsheet) |
+| [3894-traffic-signal-color](https://github.com/0xp-g/dsa/tree/master/3894-traffic-signal-color) |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/0xp-g/dsa/tree/master/3955-valid-binary-strings-with-cost-limit) |
 ## Design
 |  |
@@ -359,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/0xp-g/dsa/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3336-water-bottles-ii](https://github.com/0xp-g/dsa/tree/master/3336-water-bottles-ii) |
 | [3744-minimum-operations-to-make-array-elements-zero](https://github.com/0xp-g/dsa/tree/master/3744-minimum-operations-to-make-array-elements-zero) |
+| [3894-traffic-signal-color](https://github.com/0xp-g/dsa/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -383,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3336-water-bottles-ii](https://github.com/0xp-g/dsa/tree/master/3336-water-bottles-ii) |
 | [3834-merge-adjacent-equal-elements](https://github.com/0xp-g/dsa/tree/master/3834-merge-adjacent-equal-elements) |
 | [3842-toggle-light-bulbs](https://github.com/0xp-g/dsa/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/0xp-g/dsa/tree/master/3894-traffic-signal-color) |
 ## Combinatorics
 |  |
 | ------- |
